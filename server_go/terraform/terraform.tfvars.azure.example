@@ -1,0 +1,30 @@
+# Example Terraform variables for Azure deployment
+# Copy this file to terraform.tfvars and customize for your environment
+
+# Deployment configuration
+deployment_target = "azure"
+environment       = "dev"
+
+# Azure specific configuration
+azure_location           = "East US"
+azure_resource_group_name = "breakpad-rg"
+
+# Application configuration
+app_port   = 8080
+app_image  = "your-registry.azurecr.io/breakpad-server:latest"  # Update with your image
+app_cpu    = 500   # millicores
+app_memory = 512   # MB
+
+# Security configuration
+allowed_cidr_blocks = ["0.0.0.0/0"]  # WARNING: This allows access from anywhere. Restrict in production!
+
+# Application settings
+app_config = {
+  log_level     = "info"
+  debug         = "false"
+  retain_days   = "90"
+  cleanup_hours = "24"
+  page_size     = "20"
+  max_file_size = "100"
+  workers       = "2"
+}

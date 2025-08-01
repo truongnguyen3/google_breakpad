@@ -1,0 +1,27 @@
+# Example Terraform variables for Google Cloud Platform deployment
+# Copy this file to terraform.tfvars and customize for your environment
+
+# Deployment configuration
+deployment_target = "gcp"
+environment       = "dev"
+
+# GCP specific configuration
+gcp_project_id = "your-gcp-project-id"  # REQUIRED: Set your GCP project ID
+gcp_region     = "us-central1"
+
+# Application configuration
+app_port   = 8080
+app_image  = "gcr.io/your-gcp-project-id/breakpad-server:latest"  # Update with your image
+app_cpu    = 500   # millicores
+app_memory = 512   # MB
+
+# Application settings
+app_config = {
+  log_level     = "info"
+  debug         = "false"
+  retain_days   = "90"
+  cleanup_hours = "24"
+  page_size     = "20"
+  max_file_size = "100"
+  workers       = "2"
+}

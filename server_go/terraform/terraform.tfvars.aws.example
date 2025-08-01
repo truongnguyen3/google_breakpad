@@ -1,0 +1,37 @@
+# Example Terraform variables for AWS deployment
+# Copy this file to terraform.tfvars and customize for your environment
+
+# Deployment configuration
+deployment_target = "aws"
+environment       = "dev"
+
+# AWS specific configuration
+aws_region      = "us-west-2"
+instance_type   = "t3.small"
+aws_vpc_cidr    = "10.0.0.0/16"
+
+# Application configuration
+app_port   = 8080
+app_image  = "breakpad-server:latest"
+app_cpu    = 500
+app_memory = 512
+
+# Storage configuration
+database_volume_size = 10
+data_volume_size     = 20
+
+# Security configuration
+allowed_cidr_blocks = ["0.0.0.0/0"]  # WARNING: This allows access from anywhere. Restrict in production!
+enable_https        = false           # Set to true in production with a valid domain
+domain_name         = ""              # Set your domain name for SSL certificate
+
+# Application settings
+app_config = {
+  log_level     = "info"
+  debug         = "false"
+  retain_days   = "90"
+  cleanup_hours = "24"
+  page_size     = "20"
+  max_file_size = "100"
+  workers       = "2"
+}
