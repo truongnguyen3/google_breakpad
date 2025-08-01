@@ -1,0 +1,49 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildAndRun"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "5a0895a258d38ed835a11677edf05bd63cdc8ed9f715a09f56a01ae616ded475"
+    }
+  ],
+  "containerPath" : "/Users/truong.nguyen3/Documents/_work_samples/breakpad/src/client/mac/Breakpad.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "configurationName" : "Release",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "ARCHS" : "x86_64",
+          "BUILD_DIR" : "/Users/truong.nguyen3/Documents/_work_samples/breakpad/build/macosx/intel",
+          "BUILD_LIBRARY_FOR_DISTRIBUTION" : "YES",
+          "CLANG_CXX_LANGUAGE_STANDARD" : "c++17",
+          "GCC_PREPROCESSOR_DEFINITIONS" : "$GCC_PREPROCESSOR_DEFINITIONS MAC_OS_X_VERSION_MAX_ALLOWED=MAC_OS_X_VERSION_10_15",
+          "MACOSX_DEPLOYMENT_TARGET" : "10.15",
+          "SDKROOT" : "macosx15.2",
+          "SKIP_INSTALL" : "NO"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "COLOR_DIAGNOSTICS" : "YES",
+          "diagnostic_message_length" : "108",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO"
+        }
+      }
+    }
+  },
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : false,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : false
+}

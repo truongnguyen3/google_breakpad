@@ -1,0 +1,55 @@
+# Breakpad Server Configuration
+
+# Server settings
+port: "8080"
+host: "0.0.0.0"
+debug: false
+
+# Database settings
+database: "./breakpad.db"
+
+# Storage settings
+storage: "./data"
+
+# Processing settings
+processing:
+  # Maximum file size for uploads (in MB)
+  max_file_size: 100
+  
+  # Background processing workers
+  workers: 2
+  
+  # Cleanup settings
+  cleanup:
+    # Delete crash reports older than (days)
+    retain_days: 90
+    
+    # Run cleanup every (hours)
+    interval_hours: 24
+
+# Logging settings
+logging:
+  level: "info"  # debug, info, warn, error
+  format: "text" # text, json
+
+# Web UI settings
+web:
+  # Enable web dashboard
+  enabled: true
+  
+  # Page size for reports listing
+  page_size: 20
+
+# Security settings
+security:
+  # Enable CORS
+  cors_enabled: true
+  
+  # Allowed origins for CORS (empty = all)
+  cors_origins: []
+  
+  # Enable rate limiting
+  rate_limit_enabled: false
+  
+  # Requests per minute per IP
+  rate_limit_rpm: 60

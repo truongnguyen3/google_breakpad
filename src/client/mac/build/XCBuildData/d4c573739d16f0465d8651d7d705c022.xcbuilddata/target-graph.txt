@@ -1,0 +1,9 @@
+Target dependency graph (4 targets)
+Target 'Breakpad' in project 'Breakpad'
+➜ Explicit dependency on target 'breakpadUtilities' in project 'Breakpad'
+➜ Explicit dependency on target 'Inspector' in project 'Breakpad'
+➜ Explicit dependency on target 'crash_report_sender' in project 'Breakpad'
+Target 'crash_report_sender' in project 'Breakpad' (no dependencies)
+Target 'Inspector' in project 'Breakpad'
+➜ Explicit dependency on target 'breakpadUtilities' in project 'Breakpad'
+Target 'breakpadUtilities' in project 'Breakpad' (no dependencies)

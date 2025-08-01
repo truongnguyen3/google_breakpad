@@ -1,0 +1,183 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/truong.nguyen3/Documents/_work_samples/breakpad/build/macosx/apple_silicon/Release/Breakpad.framework/Versions/A/Breakpad'
+relocations:
+  - { offset: 0xE58A8, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload multipartBoundary]', symObjAddr: 0x0, symBinAddr: 0x3048, symSize: 0x48 }
+  - { offset: 0xE5936, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload multipartBoundary]', symObjAddr: 0x0, symBinAddr: 0x3048, symSize: 0x48 }
+  - { offset: 0xE5998, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload formDataForKey:value:]', symObjAddr: 0x48, symBinAddr: 0x3090, symSize: 0x8C }
+  - { offset: 0xE5A58, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload appendBoundaryData:]', symObjAddr: 0xD4, symBinAddr: 0x311C, symSize: 0x5C }
+  - { offset: 0xE5ABB, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload initWithURL:]', symObjAddr: 0x130, symBinAddr: 0x3178, symSize: 0x78 }
+  - { offset: 0xE5B02, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload dealloc]', symObjAddr: 0x1A8, symBinAddr: 0x31F0, symSize: 0x70 }
+  - { offset: 0xE5B35, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload setParameters:]', symObjAddr: 0x218, symBinAddr: 0x3260, symSize: 0x4C }
+  - { offset: 0xE5B78, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload parameters]', symObjAddr: 0x264, symBinAddr: 0x32AC, symSize: 0x10 }
+  - { offset: 0xE5BAF, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload addFileAtPath:name:]', symObjAddr: 0x274, symBinAddr: 0x32BC, symSize: 0x10 }
+  - { offset: 0xE5BFE, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload addFileContents:name:]', symObjAddr: 0x284, symBinAddr: 0x32CC, symSize: 0x10 }
+  - { offset: 0xE5C4D, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload files]', symObjAddr: 0x294, symBinAddr: 0x32DC, symSize: 0x10 }
+  - { offset: 0xE5C84, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload HTTPMethod]', symObjAddr: 0x2A4, symBinAddr: 0x32EC, symSize: 0xC }
+  - { offset: 0xE5CB7, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload contentType]', symObjAddr: 0x2B0, symBinAddr: 0x32F8, symSize: 0x40 }
+  - { offset: 0xE5CEE, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload bodyData]', symObjAddr: 0x2F0, symBinAddr: 0x3338, symSize: 0x1E4 }
+  - { offset: 0xE5E69, size: 0x8, addend: 0x0, symName: '-[HTTPGetRequest HTTPMethod]', symObjAddr: 0x0, symBinAddr: 0x351C, symSize: 0xC }
+  - { offset: 0xE5EBE, size: 0x8, addend: 0x0, symName: '-[HTTPGetRequest HTTPMethod]', symObjAddr: 0x0, symBinAddr: 0x351C, symSize: 0xC }
+  - { offset: 0xE60BF, size: 0x8, addend: 0x0, symName: __ZN24ProtectedMemoryAllocatorC2Em, symObjAddr: 0x0, symBinAddr: 0x3528, symSize: 0x54 }
+  - { offset: 0xE61CF, size: 0x8, addend: 0x0, symName: __ZN24ProtectedMemoryAllocatorC1Em, symObjAddr: 0x54, symBinAddr: 0x357C, symSize: 0x54 }
+  - { offset: 0xE6271, size: 0x8, addend: 0x0, symName: __ZN24ProtectedMemoryAllocatorD2Ev, symObjAddr: 0xA8, symBinAddr: 0x35D0, symSize: 0x38 }
+  - { offset: 0xE62CB, size: 0x8, addend: 0x0, symName: __ZN24ProtectedMemoryAllocatorD1Ev, symObjAddr: 0xF0, symBinAddr: 0x3618, symSize: 0x4 }
+  - { offset: 0xE62F9, size: 0x8, addend: 0x0, symName: __ZN24ProtectedMemoryAllocatorD1Ev, symObjAddr: 0xF0, symBinAddr: 0x3618, symSize: 0x4 }
+  - { offset: 0xE630D, size: 0x8, addend: 0x0, symName: __ZN24ProtectedMemoryAllocator8AllocateEm, symObjAddr: 0xF4, symBinAddr: 0x361C, symSize: 0x38 }
+  - { offset: 0xE6363, size: 0x8, addend: 0x0, symName: __ZN24ProtectedMemoryAllocator7ProtectEv, symObjAddr: 0x12C, symBinAddr: 0x3654, symSize: 0x20 }
+  - { offset: 0xE63E9, size: 0x8, addend: 0x0, symName: __ZN24ProtectedMemoryAllocator9UnprotectEv, symObjAddr: 0x14C, symBinAddr: 0x3674, symSize: 0x20 }
+  - { offset: 0xE6460, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x3694, symSize: 0x284 }
+  - { offset: 0xE6638, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x3694, symSize: 0x284 }
+  - { offset: 0xE67CE, size: 0x8, addend: 0x0, symName: _Usage, symObjAddr: 0x284, symBinAddr: 0x3918, symSize: 0xB8 }
+  - { offset: 0xE6816, size: 0x8, addend: 0x0, symName: _Usage, symObjAddr: 0x284, symBinAddr: 0x3918, symSize: 0xB8 }
+  - { offset: 0xE68E0, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16s_exception_maskE, symObjAddr: 0x1250, symBinAddr: 0x10F88, symSize: 0x0 }
+  - { offset: 0xE68FA, size: 0x8, addend: 0x0, symName: __ZN15google_breakpadL14gProtectedDataE.0, symObjAddr: 0x2DD18, symBinAddr: 0x10F90, symSize: 0x0 }
+  - { offset: 0xE7177, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad19breakpad_exc_serverEP17mach_msg_header_tS1_, symObjAddr: 0x0, symBinAddr: 0x39D0, symSize: 0x4 }
+  - { offset: 0xE719F, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad19breakpad_exc_serverEP17mach_msg_header_tS1_, symObjAddr: 0x0, symBinAddr: 0x39D0, symSize: 0x4 }
+  - { offset: 0xE71BB, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ForwardExceptionEjjiPij, symObjAddr: 0x34, symBinAddr: 0x3A04, symSize: 0x144 }
+  - { offset: 0xEFBE2, size: 0x8, addend: 0x0, symName: _catch_exception_raise, symObjAddr: 0x4, symBinAddr: 0x39D4, symSize: 0x30 }
+  - { offset: 0xF03A6, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandlerC2ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEPFbPvEPFbPKcSE_SA_bESA_bSE_, symObjAddr: 0x178, symBinAddr: 0x3B48, symSize: 0x118 }
+  - { offset: 0xF0AE6, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler13set_dump_pathERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEE, symObjAddr: 0x290, symBinAddr: 0x3C60, symSize: 0x38 }
+  - { offset: 0xF0BC5, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler5SetupEb, symObjAddr: 0x2C8, symBinAddr: 0x3C98, symSize: 0x114 }
+  - { offset: 0xF0D81, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler12UpdateNextIDEv, symObjAddr: 0x774, symBinAddr: 0x4134, symSize: 0x80 }
+  - { offset: 0xF10EB, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler14InstallHandlerEv, symObjAddr: 0xF74, symBinAddr: 0x4934, symSize: 0x140 }
+  - { offset: 0xF1441, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandlerC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEPFbPvEPFbPKcSE_SA_bESA_bSE_, symObjAddr: 0x3DC, symBinAddr: 0x3DAC, symSize: 0x4 }
+  - { offset: 0xF149A, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandlerC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEPFbPvEPFbPKcSE_SA_bESA_bSE_, symObjAddr: 0x3DC, symBinAddr: 0x3DAC, symSize: 0x4 }
+  - { offset: 0xF14DE, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandlerC2EPFbPviiijES1_b, symObjAddr: 0x3E0, symBinAddr: 0x3DB0, symSize: 0xB8 }
+  - { offset: 0xF1730, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandlerC2EPFbPviiijES1_b.cold.1, symObjAddr: 0x10B4, symBinAddr: 0x89AC, symSize: 0x7C }
+  - { offset: 0xF188C, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandlerC1EPFbPviiijES1_b, symObjAddr: 0x498, symBinAddr: 0x3E68, symSize: 0x4 }
+  - { offset: 0xF18ED, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandlerC1EPFbPviiijES1_b, symObjAddr: 0x498, symBinAddr: 0x3E68, symSize: 0x4 }
+  - { offset: 0xF1919, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandlerD2Ev, symObjAddr: 0x49C, symBinAddr: 0x3E6C, symSize: 0x78 }
+  - { offset: 0xF1E31, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler8TeardownEv, symObjAddr: 0x514, symBinAddr: 0x3EE4, symSize: 0xF8 }
+  - { offset: 0xF2011, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler16UninstallHandlerEb, symObjAddr: 0xE60, symBinAddr: 0x4820, symSize: 0xC8 }
+  - { offset: 0xF21C4, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandlerD1Ev, symObjAddr: 0x61C, symBinAddr: 0x3FDC, symSize: 0x4 }
+  - { offset: 0xF21E8, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandlerD1Ev, symObjAddr: 0x61C, symBinAddr: 0x3FDC, symSize: 0x4 }
+  - { offset: 0xF21FC, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler13WriteMinidumpEb, symObjAddr: 0x620, symBinAddr: 0x3FE0, symSize: 0x90 }
+  - { offset: 0xF22D4, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler26SendMessageToHandlerThreadENS_20HandlerThreadMessageE, symObjAddr: 0x6B0, symBinAddr: 0x4070, symSize: 0xC4 }
+  - { offset: 0xF2469, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler13WriteMinidumpERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEbPFbPKcSB_PvbESC_, symObjAddr: 0x7F4, symBinAddr: 0x41B4, symSize: 0xA8 }
+  - { offset: 0xF2E08, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler21WriteMinidumpForChildEjjRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEPFbPKcSB_PvbESC_, symObjAddr: 0x89C, symBinAddr: 0x425C, symSize: 0x168 }
+  - { offset: 0xF37CA, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler26WriteMinidumpWithExceptionEiiiP19__darwin_ucontext64jbb, symObjAddr: 0xA04, symBinAddr: 0x43C4, symSize: 0x1B8 }
+  - { offset: 0xF3A51, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler14WaitForMessageEPv, symObjAddr: 0xBBC, symBinAddr: 0x457C, symSize: 0x194 }
+  - { offset: 0xF3CA5, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler14SuspendThreadsEv, symObjAddr: 0xD50, symBinAddr: 0x4710, symSize: 0x88 }
+  - { offset: 0xF3D46, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler13ResumeThreadsEv, symObjAddr: 0xDD8, symBinAddr: 0x4798, symSize: 0x88 }
+  - { offset: 0xF3ECC, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler13SignalHandlerEiP9__siginfoPv, symObjAddr: 0xF28, symBinAddr: 0x48E8, symSize: 0x4C }
+  - { offset: 0xF3F89, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16ExceptionHandler14InstallHandlerEv.cold.1, symObjAddr: 0x1130, symBinAddr: 0x8A28, symSize: 0x4C }
+  - { offset: 0xF645E, size: 0x8, addend: 0x0, symName: '-[HTTPPutRequest dealloc]', symObjAddr: 0x0, symBinAddr: 0x4A74, symSize: 0x50 }
+  - { offset: 0xF64C6, size: 0x8, addend: 0x0, symName: '-[HTTPPutRequest dealloc]', symObjAddr: 0x0, symBinAddr: 0x4A74, symSize: 0x50 }
+  - { offset: 0xF64F9, size: 0x8, addend: 0x0, symName: '-[HTTPPutRequest setFile:]', symObjAddr: 0x50, symBinAddr: 0x4AC4, symSize: 0x30 }
+  - { offset: 0xF653C, size: 0x8, addend: 0x0, symName: '-[HTTPPutRequest HTTPMethod]', symObjAddr: 0x80, symBinAddr: 0x4AF4, symSize: 0xC }
+  - { offset: 0xF656F, size: 0x8, addend: 0x0, symName: '-[HTTPPutRequest bodyData]', symObjAddr: 0x8C, symBinAddr: 0x4B00, symSize: 0x1C }
+  - { offset: 0xF6608, size: 0x8, addend: 0x0, symName: _gMasterAllocator, symObjAddr: 0x32420, symBinAddr: 0x10F98, symSize: 0x0 }
+  - { offset: 0xF6700, size: 0x8, addend: 0x0, symName: _gKeyValueAllocator, symObjAddr: 0x32428, symBinAddr: 0x10FA0, symSize: 0x0 }
+  - { offset: 0xF6716, size: 0x8, addend: 0x0, symName: _gBreakpadAllocator, symObjAddr: 0x32430, symBinAddr: 0x10FA8, symSize: 0x0 }
+  - { offset: 0xF672C, size: 0x8, addend: 0x0, symName: _gDictionaryMutex, symObjAddr: 0x32438, symBinAddr: 0x10FB0, symSize: 0x0 }
+  - { offset: 0xFA1F9, size: 0x8, addend: 0x0, symName: __ZNSt3__120__throw_length_errorB8ne180100EPKc, symObjAddr: 0x1C8C, symBinAddr: 0x6798, symSize: 0x50 }
+  - { offset: 0xFD293, size: 0x8, addend: 0x0, symName: __ZN8Breakpad30ExceptionHandlerDirectCallbackEPviiij, symObjAddr: 0x0, symBinAddr: 0x4B1C, symSize: 0xC }
+  - { offset: 0xFD312, size: 0x8, addend: 0x0, symName: __ZN8Breakpad15HandleExceptionEiiij, symObjAddr: 0xC, symBinAddr: 0x4B28, symSize: 0x2B4 }
+  - { offset: 0xFDA30, size: 0x8, addend: 0x0, symName: __ZN8Breakpad22HandleMinidumpCallbackEPKcS1_Pvb, symObjAddr: 0x2C0, symBinAddr: 0x4DDC, symSize: 0x40 }
+  - { offset: 0xFDAAA, size: 0x8, addend: 0x0, symName: __ZN8Breakpad14HandleMinidumpEPKcS1_, symObjAddr: 0x300, symBinAddr: 0x4E1C, symSize: 0xEC }
+  - { offset: 0xFDC97, size: 0x8, addend: 0x0, symName: _GetResourcePath, symObjAddr: 0x3EC, symBinAddr: 0x4F08, symSize: 0x8C }
+  - { offset: 0xFDE75, size: 0x8, addend: 0x0, symName: __ZN8Breakpad10InitializeEP12NSDictionary, symObjAddr: 0x478, symBinAddr: 0x4F94, symSize: 0x168 }
+  - { offset: 0xFE0DC, size: 0x8, addend: 0x0, symName: __ZN8Breakpad17ExtractParametersEP12NSDictionary, symObjAddr: 0x5E0, symBinAddr: 0x50FC, symSize: 0x768 }
+  - { offset: 0xFE54E, size: 0x8, addend: 0x0, symName: __ZN8Breakpad19InitializeInProcessEP12NSDictionary, symObjAddr: 0xD48, symBinAddr: 0x5864, symSize: 0xF4 }
+  - { offset: 0xFE8A8, size: 0x8, addend: 0x0, symName: __ZN8Breakpad22InitializeOutOfProcessEP12NSDictionary, symObjAddr: 0xE3C, symBinAddr: 0x5958, symSize: 0x134 }
+  - { offset: 0xFEA10, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16NonAllocatingMapILm256ELm256ELm64EE11SetKeyValueEPKcS3_, symObjAddr: 0x1074, symBinAddr: 0x5B90, symSize: 0xE0 }
+  - { offset: 0xFEBBF, size: 0x8, addend: 0x0, symName: _BreakpadAddUploadParameter, symObjAddr: 0x1154, symBinAddr: 0x5C70, symSize: 0xCC }
+  - { offset: 0xFEE51, size: 0x8, addend: 0x0, symName: __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8ne180100ILi0EEEPKc, symObjAddr: 0x1BC8, symBinAddr: 0x66D4, symSize: 0xB0 }
+  - { offset: 0xFF234, size: 0x8, addend: 0x0, symName: __ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB8ne180100Ev, symObjAddr: 0x1C78, symBinAddr: 0x6784, symSize: 0x14 }
+  - { offset: 0xFF24E, size: 0x8, addend: 0x0, symName: __ZN8Breakpad8KeyValueEP8NSString, symObjAddr: 0xFE4, symBinAddr: 0x5B00, symSize: 0x58 }
+  - { offset: 0xFF2F0, size: 0x8, addend: 0x0, symName: __ZNK15google_breakpad16NonAllocatingMapILm256ELm256ELm64EE14GetValueForKeyEPKc, symObjAddr: 0xF70, symBinAddr: 0x5A8C, symSize: 0x74 }
+  - { offset: 0xFF377, size: 0x8, addend: 0x0, symName: __ZN8BreakpadD2Ev, symObjAddr: 0x103C, symBinAddr: 0x5B58, symSize: 0x34 }
+  - { offset: 0xFF3A4, size: 0x8, addend: 0x0, symName: __ZN8BreakpadD1Ev, symObjAddr: 0x1070, symBinAddr: 0x5B8C, symSize: 0x4 }
+  - { offset: 0xFF3C8, size: 0x8, addend: 0x0, symName: __ZN8BreakpadD1Ev, symObjAddr: 0x1070, symBinAddr: 0x5B8C, symSize: 0x4 }
+  - { offset: 0xFF3DC, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16NonAllocatingMapILm256ELm256ELm64EE9RemoveKeyEPKc, symObjAddr: 0x12C0, symBinAddr: 0x5DDC, symSize: 0x70 }
+  - { offset: 0xFF5F0, size: 0x8, addend: 0x0, symName: __ZN8Breakpad11SetKeyValueEP8NSStringS1_, symObjAddr: 0x1220, symBinAddr: 0x5D3C, symSize: 0x60 }
+  - { offset: 0xFF635, size: 0x8, addend: 0x0, symName: __ZN21ProtectedMemoryLockerD2Ev, symObjAddr: 0x1B94, symBinAddr: 0x66A0, symSize: 0x34 }
+  - { offset: 0xFF681, size: 0x8, addend: 0x0, symName: __ZN8Breakpad14RemoveKeyValueEP8NSString, symObjAddr: 0x1280, symBinAddr: 0x5D9C, symSize: 0x40 }
+  - { offset: 0xFF6DE, size: 0x8, addend: 0x0, symName: __ZN8Breakpad21GenerateAndSendReportEv, symObjAddr: 0x1330, symBinAddr: 0x5E4C, symSize: 0x64 }
+  - { offset: 0xFF761, size: 0x8, addend: 0x0, symName: _BreakpadCreate, symObjAddr: 0x1394, symBinAddr: 0x5EB0, symSize: 0x180 }
+  - { offset: 0xFF831, size: 0x8, addend: 0x0, symName: __ZN8Breakpad6CreateEP12NSDictionary, symObjAddr: 0x1514, symBinAddr: 0x6030, symSize: 0x70 }
+  - { offset: 0xFF9B2, size: 0x8, addend: 0x0, symName: _BreakpadRelease, symObjAddr: 0x1594, symBinAddr: 0x60A0, symSize: 0x88 }
+  - { offset: 0xFFA7C, size: 0x8, addend: 0x0, symName: _BreakpadSetKeyValue, symObjAddr: 0x161C, symBinAddr: 0x6128, symSize: 0xD8 }
+  - { offset: 0xFFC4C, size: 0x8, addend: 0x0, symName: _BreakpadRemoveUploadParameter, symObjAddr: 0x16F4, symBinAddr: 0x6200, symSize: 0xE4 }
+  - { offset: 0xFFDF0, size: 0x8, addend: 0x0, symName: _BreakpadKeyValue, symObjAddr: 0x17D8, symBinAddr: 0x62E4, symSize: 0xC4 }
+  - { offset: 0xFFF5D, size: 0x8, addend: 0x0, symName: _BreakpadRemoveKeyValue, symObjAddr: 0x189C, symBinAddr: 0x63A8, symSize: 0xC4 }
+  - { offset: 0x1000E6, size: 0x8, addend: 0x0, symName: _BreakpadGenerateAndSendReport, symObjAddr: 0x1960, symBinAddr: 0x646C, symSize: 0xB4 }
+  - { offset: 0x100263, size: 0x8, addend: 0x0, symName: _BreakpadSetFilterCallback, symObjAddr: 0x1A14, symBinAddr: 0x6520, symSize: 0xA4 }
+  - { offset: 0x1003B8, size: 0x8, addend: 0x0, symName: _BreakpadAddLogFile, symObjAddr: 0x1AB8, symBinAddr: 0x65C4, symSize: 0xDC }
+  - { offset: 0x1006A0, size: 0x8, addend: 0x0, symName: __ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB8ne180100Ev, symObjAddr: 0x1C78, symBinAddr: 0x6784, symSize: 0x14 }
+  - { offset: 0x1006CA, size: 0x8, addend: 0x0, symName: __ZNSt3__120__throw_length_errorB8ne180100EPKc, symObjAddr: 0x1C8C, symBinAddr: 0x6798, symSize: 0x50 }
+  - { offset: 0x1006D5, size: 0x8, addend: 0x0, symName: __ZNSt12length_errorC1B8ne180100EPKc, symObjAddr: 0x1CDC, symBinAddr: 0x67E8, symSize: 0x24 }
+  - { offset: 0x102895, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad14LaunchReporterEPKcS1_, symObjAddr: 0x0, symBinAddr: 0x680C, symSize: 0xB8 }
+  - { offset: 0x1028BE, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad14LaunchReporterEPKcS1_, symObjAddr: 0x0, symBinAddr: 0x680C, symSize: 0xB8 }
+  - { offset: 0x102A2B, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad14LaunchReporterEPKcS1_.cold.1, symObjAddr: 0xB8, symBinAddr: 0x8A74, symSize: 0x38 }
+  - { offset: 0x102A43, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad14LaunchReporterEPKcS1_.cold.2, symObjAddr: 0xF0, symBinAddr: 0x8AAC, symSize: 0x54 }
+  - { offset: 0x102B36, size: 0x8, addend: 0x0, symName: __ZN14OnDemandServer6CreateEPKcS1_bPi, symObjAddr: 0x0, symBinAddr: 0x68C4, symSize: 0x80 }
+  - { offset: 0x102C41, size: 0x8, addend: 0x0, symName: __ZN14OnDemandServer10InitializeEPKcS1_b, symObjAddr: 0x80, symBinAddr: 0x6944, symSize: 0x114 }
+  - { offset: 0x102DD2, size: 0x8, addend: 0x0, symName: __ZN14OnDemandServerD2Ev, symObjAddr: 0x1F4, symBinAddr: 0x6AB8, symSize: 0x34 }
+  - { offset: 0x102F1F, size: 0x8, addend: 0x0, symName: __ZN14OnDemandServer10UnregisterEv, symObjAddr: 0x198, symBinAddr: 0x6A5C, symSize: 0x5C }
+  - { offset: 0x102F9B, size: 0x8, addend: 0x0, symName: __ZN14OnDemandServerD1Ev, symObjAddr: 0x194, symBinAddr: 0x6A58, symSize: 0x4 }
+  - { offset: 0x102FBF, size: 0x8, addend: 0x0, symName: __ZN14OnDemandServerD1Ev, symObjAddr: 0x194, symBinAddr: 0x6A58, symSize: 0x4 }
+  - { offset: 0x102FEC, size: 0x8, addend: 0x0, symName: __ZN14OnDemandServer14LaunchOnDemandEv, symObjAddr: 0x238, symBinAddr: 0x6AEC, symSize: 0x38 }
+  - { offset: 0x103049, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad21CrashGenerationClient23RequestDumpForExceptionEiiij, symObjAddr: 0x0, symBinAddr: 0x6B24, symSize: 0x194 }
+  - { offset: 0x103194, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad21CrashGenerationClient23RequestDumpForExceptionEiiij, symObjAddr: 0x0, symBinAddr: 0x6B24, symSize: 0x194 }
+  - { offset: 0x10BADC, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad21CrashGenerationServerC2EPKcPFbPvES3_PFvS3_RKNS_10ClientInfoERKNSt3__112basic_stringIcNS9_11char_traitsIcEENS9_9allocatorIcEEEEES3_PFvS3_S8_ES3_bSH_, symObjAddr: 0x0, symBinAddr: 0x6CB8, symSize: 0xDC }
+  - { offset: 0x10BE1B, size: 0x8, addend: 0x0, symName: __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE25__init_copy_ctor_externalEPKcm, symObjAddr: 0x578, symBinAddr: 0x7220, symSize: 0x8C }
+  - { offset: 0x10C446, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad21CrashGenerationServerC1EPKcPFbPvES3_PFvS3_RKNS_10ClientInfoERKNSt3__112basic_stringIcNS9_11char_traitsIcEENS9_9allocatorIcEEEEES3_PFvS3_S8_ES3_bSH_, symObjAddr: 0xDC, symBinAddr: 0x6D94, symSize: 0x14 }
+  - { offset: 0x10C53D, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad21CrashGenerationServerD2Ev, symObjAddr: 0xF0, symBinAddr: 0x6DA8, symSize: 0x5C }
+  - { offset: 0x10C7F6, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad21CrashGenerationServer4StopEv, symObjAddr: 0x14C, symBinAddr: 0x6E04, symSize: 0xC0 }
+  - { offset: 0x10C991, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad21CrashGenerationServerD1Ev, symObjAddr: 0x21C, symBinAddr: 0x6EC4, symSize: 0x4 }
+  - { offset: 0x10C9BF, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad21CrashGenerationServerD1Ev, symObjAddr: 0x21C, symBinAddr: 0x6EC4, symSize: 0x4 }
+  - { offset: 0x10C9D3, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad21CrashGenerationServer5StartEv, symObjAddr: 0x220, symBinAddr: 0x6EC8, symSize: 0x40 }
+  - { offset: 0x10CA73, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad21CrashGenerationServer15WaitForMessagesEPv, symObjAddr: 0x260, symBinAddr: 0x6F08, symSize: 0x2C }
+  - { offset: 0x10CAC0, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad21CrashGenerationServer17WaitForOneMessageEv, symObjAddr: 0x28C, symBinAddr: 0x6F34, symSize: 0x2B0 }
+  - { offset: 0x10D84F, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad11MachMessage7GetDataEv, symObjAddr: 0x53C, symBinAddr: 0x71E4, symSize: 0x3C }
+  - { offset: 0x10FB2C, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad25EnsureDirectoryPathExistsEP8NSString, symObjAddr: 0x0, symBinAddr: 0x72AC, symSize: 0x78 }
+  - { offset: 0x10FB5C, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad25EnsureDirectoryPathExistsEP8NSString, symObjAddr: 0x0, symBinAddr: 0x72AC, symSize: 0x78 }
+  - { offset: 0x10FBE7, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad10ConfigFile9WriteDataEPKvm, symObjAddr: 0x78, symBinAddr: 0x7324, symSize: 0x2C }
+  - { offset: 0x10FCB4, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad10ConfigFile16AppendConfigDataEPKcPKvm, symObjAddr: 0xA4, symBinAddr: 0x7350, symSize: 0x118 }
+  - { offset: 0x10FEE5, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad10ConfigFile18AppendConfigStringEPKcS2_, symObjAddr: 0x1BC, symBinAddr: 0x7468, symSize: 0x44 }
+  - { offset: 0x10FF71, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad10ConfigFile25AppendCrashTimeParametersEPKc, symObjAddr: 0x200, symBinAddr: 0x74AC, symSize: 0x100 }
+  - { offset: 0x11023C, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad10ConfigFile9WriteFileEPKcPKNS_16NonAllocatingMapILm256ELm256ELm64EEES2_S2_, symObjAddr: 0x300, symBinAddr: 0x75AC, symSize: 0x1A0 }
+  - { offset: 0x11058D, size: 0x8, addend: 0x0, symName: __Z16GetLocalArchInfov, symObjAddr: 0x0, symBinAddr: 0x774C, symSize: 0xC }
+  - { offset: 0x111345, size: 0x8, addend: 0x0, symName: __Z16GetLocalArchInfov, symObjAddr: 0x0, symBinAddr: 0x774C, symSize: 0xC }
+  - { offset: 0x111371, size: 0x8, addend: 0x0, symName: __Z19GetArchInfoFromNamePKc, symObjAddr: 0xC, symBinAddr: 0x7758, symSize: 0x34 }
+  - { offset: 0x111438, size: 0x8, addend: 0x0, symName: __Z18GetNameFromCPUTypeii, symObjAddr: 0x40, symBinAddr: 0x778C, symSize: 0x28 }
+  - { offset: 0x11272F, size: 0x8, addend: 0x0, symName: '-[HTTPSimplePostRequest dealloc]', symObjAddr: 0x0, symBinAddr: 0x77B4, symSize: 0x60 }
+  - { offset: 0x1127A4, size: 0x8, addend: 0x0, symName: '-[HTTPSimplePostRequest dealloc]', symObjAddr: 0x0, symBinAddr: 0x77B4, symSize: 0x60 }
+  - { offset: 0x1127D7, size: 0x8, addend: 0x0, symName: '-[HTTPSimplePostRequest setContentType:]', symObjAddr: 0x60, symBinAddr: 0x7814, symSize: 0x30 }
+  - { offset: 0x11281A, size: 0x8, addend: 0x0, symName: '-[HTTPSimplePostRequest setBody:]', symObjAddr: 0x90, symBinAddr: 0x7844, symSize: 0x30 }
+  - { offset: 0x11285D, size: 0x8, addend: 0x0, symName: '-[HTTPSimplePostRequest HTTPMethod]', symObjAddr: 0xC0, symBinAddr: 0x7874, symSize: 0xC }
+  - { offset: 0x112890, size: 0x8, addend: 0x0, symName: '-[HTTPSimplePostRequest contentType]', symObjAddr: 0xCC, symBinAddr: 0x7880, symSize: 0x10 }
+  - { offset: 0x1128C7, size: 0x8, addend: 0x0, symName: '-[HTTPSimplePostRequest bodyData]', symObjAddr: 0xDC, symBinAddr: 0x7890, symSize: 0x50 }
+  - { offset: 0x11295C, size: 0x8, addend: 0x0, symName: _PercentEncodeNSString, symObjAddr: 0x0, symBinAddr: 0x78E0, symSize: 0x30 }
+  - { offset: 0x11296A, size: 0x8, addend: 0x0, symName: _PercentEncodeNSString, symObjAddr: 0x0, symBinAddr: 0x78E0, symSize: 0x30 }
+  - { offset: 0x1129C2, size: 0x8, addend: 0x0, symName: '-[HTTPRequest initWithURL:]', symObjAddr: 0x0, symBinAddr: 0x7910, symSize: 0x58 }
+  - { offset: 0x112A09, size: 0x8, addend: 0x0, symName: '-[HTTPRequest initWithURL:]', symObjAddr: 0x0, symBinAddr: 0x7910, symSize: 0x58 }
+  - { offset: 0x112A50, size: 0x8, addend: 0x0, symName: '-[HTTPRequest dealloc]', symObjAddr: 0x58, symBinAddr: 0x7968, symSize: 0x50 }
+  - { offset: 0x112A83, size: 0x8, addend: 0x0, symName: '-[HTTPRequest URL]', symObjAddr: 0xA8, symBinAddr: 0x79B8, symSize: 0x8 }
+  - { offset: 0x112ABA, size: 0x8, addend: 0x0, symName: '-[HTTPRequest response]', symObjAddr: 0xB0, symBinAddr: 0x79C0, symSize: 0x8 }
+  - { offset: 0x112AF1, size: 0x8, addend: 0x0, symName: '-[HTTPRequest HTTPMethod]', symObjAddr: 0xB8, symBinAddr: 0x79C8, symSize: 0x64 }
+  - { offset: 0x112B6E, size: 0x8, addend: 0x0, symName: '-[HTTPRequest contentType]', symObjAddr: 0x11C, symBinAddr: 0x7A2C, symSize: 0x8 }
+  - { offset: 0x112BA1, size: 0x8, addend: 0x0, symName: '-[HTTPRequest bodyData]', symObjAddr: 0x124, symBinAddr: 0x7A34, symSize: 0x8 }
+  - { offset: 0x112C90, size: 0x8, addend: 0x0, symName: '-[HTTPRequest send:]', symObjAddr: 0x12C, symBinAddr: 0x7A3C, symSize: 0x2A8 }
+  - { offset: 0x112E3A, size: 0x8, addend: 0x0, symName: '+[HTTPRequest formDataForFileContents:withName:]', symObjAddr: 0x3D4, symBinAddr: 0x7CE4, symSize: 0x88 }
+  - { offset: 0x112EF6, size: 0x8, addend: 0x0, symName: '+[HTTPRequest formDataForFile:withName:]', symObjAddr: 0x45C, symBinAddr: 0x7D6C, symSize: 0x38 }
+  - { offset: 0x112F59, size: 0x8, addend: 0x0, symName: '+[HTTPRequest formDataForKey:value:]', symObjAddr: 0x494, symBinAddr: 0x7DA4, symSize: 0x4C }
+  - { offset: 0x112FF3, size: 0x8, addend: 0x0, symName: '+[HTTPRequest appendFileToBodyData:withName:withFileOrData:]', symObjAddr: 0x4E0, symBinAddr: 0x7DF0, symSize: 0x7C }
+  - { offset: 0x113066, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0x55C, symBinAddr: 0x7E6C, symSize: 0x10 }
+  - { offset: 0x11308F, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0x56C, symBinAddr: 0x7E7C, symSize: 0xC }
+  - { offset: 0x1130AE, size: 0x8, addend: 0x0, symName: ___SendSynchronousNSURLRequest_block_invoke, symObjAddr: 0x578, symBinAddr: 0x7E88, symSize: 0x84 }
+  - { offset: 0x11318A, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32o40r48r56r, symObjAddr: 0x5FC, symBinAddr: 0x7F0C, symSize: 0x5C }
+  - { offset: 0x1131B3, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32o40r48r56r, symObjAddr: 0x658, symBinAddr: 0x7F68, symSize: 0x48 }
+  - { offset: 0x113452, size: 0x8, addend: 0x0, symName: '-[UploadURLResponse initWithUploadURL:withUploadKey:]', symObjAddr: 0x0, symBinAddr: 0x7FB0, symSize: 0x70 }
+  - { offset: 0x1134E5, size: 0x8, addend: 0x0, symName: '-[UploadURLResponse initWithUploadURL:withUploadKey:]', symObjAddr: 0x0, symBinAddr: 0x7FB0, symSize: 0x70 }
+  - { offset: 0x11353C, size: 0x8, addend: 0x0, symName: '-[UploadURLResponse dealloc]', symObjAddr: 0x70, symBinAddr: 0x8020, symSize: 0x50 }
+  - { offset: 0x11356F, size: 0x8, addend: 0x0, symName: '-[UploadURLResponse uploadURL]', symObjAddr: 0xC0, symBinAddr: 0x8070, symSize: 0x8 }
+  - { offset: 0x1135A6, size: 0x8, addend: 0x0, symName: '-[UploadURLResponse uploadKey]', symObjAddr: 0xC8, symBinAddr: 0x8078, symSize: 0x8 }
+  - { offset: 0x1135DD, size: 0x8, addend: 0x0, symName: '+[SymbolCollectorClient checkSymbolStatusOnServer:withAPIKey:withDebugFile:withDebugID:]', symObjAddr: 0xD0, symBinAddr: 0x8080, symSize: 0x254 }
+  - { offset: 0x113764, size: 0x8, addend: 0x0, symName: '+[SymbolCollectorClient createUploadURLOnServer:withAPIKey:]', symObjAddr: 0x324, symBinAddr: 0x82D4, symSize: 0x264 }
+  - { offset: 0x11389B, size: 0x8, addend: 0x0, symName: '+[SymbolCollectorClient completeUploadOnServer:withAPIKey:withUploadKey:withDebugFile:withDebugID:withType:withProductName:]', symObjAddr: 0x588, symBinAddr: 0x8538, symSize: 0x3C0 }
+  - { offset: 0x113B7C, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad22ConvertOldARM64ContextERK21MDRawContextARM64_OldP17MDRawContextARM64, symObjAddr: 0x0, symBinAddr: 0x88F8, symSize: 0xB4 }
+  - { offset: 0x113B90, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad22ConvertOldARM64ContextERK21MDRawContextARM64_OldP17MDRawContextARM64, symObjAddr: 0x0, symBinAddr: 0x88F8, symSize: 0xB4 }
+...

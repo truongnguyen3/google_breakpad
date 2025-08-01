@@ -1,0 +1,151 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/truong.nguyen3/Documents/_work_samples/breakpad/build/macosx/intel/Release/crash_report_sender.app/Contents/MacOS/crash_report_sender'
+relocations:
+  - { offset: 0x27, size: 0x8, addend: 0x0, symName: _PercentEncodeNSString, symObjAddr: 0x0, symBinAddr: 0x100000EF0, symSize: 0x38 }
+  - { offset: 0x34, size: 0x8, addend: 0x0, symName: _PercentEncodeNSString, symObjAddr: 0x0, symBinAddr: 0x100000EF0, symSize: 0x38 }
+  - { offset: 0xF8, size: 0x8, addend: 0x0, symName: '-[HTTPRequest initWithURL:]', symObjAddr: 0x0, symBinAddr: 0x100000F28, symSize: 0x57 }
+  - { offset: 0x731, size: 0x8, addend: 0x0, symName: '-[HTTPRequest initWithURL:]', symObjAddr: 0x0, symBinAddr: 0x100000F28, symSize: 0x57 }
+  - { offset: 0x786, size: 0x8, addend: 0x0, symName: '-[HTTPRequest dealloc]', symObjAddr: 0x57, symBinAddr: 0x100000F7F, symSize: 0x4A }
+  - { offset: 0x7CC, size: 0x8, addend: 0x0, symName: '-[HTTPRequest URL]', symObjAddr: 0xA1, symBinAddr: 0x100000FC9, symSize: 0xA }
+  - { offset: 0x7FE, size: 0x8, addend: 0x0, symName: '-[HTTPRequest response]', symObjAddr: 0xAB, symBinAddr: 0x100000FD3, symSize: 0xA }
+  - { offset: 0x830, size: 0x8, addend: 0x0, symName: '-[HTTPRequest HTTPMethod]', symObjAddr: 0xB5, symBinAddr: 0x100000FDD, symSize: 0x69 }
+  - { offset: 0x8CD, size: 0x8, addend: 0x0, symName: '-[HTTPRequest contentType]', symObjAddr: 0x11E, symBinAddr: 0x100001046, symSize: 0x8 }
+  - { offset: 0x8FD, size: 0x8, addend: 0x0, symName: '-[HTTPRequest bodyData]', symObjAddr: 0x126, symBinAddr: 0x10000104E, symSize: 0x8 }
+  - { offset: 0x1319, size: 0x8, addend: 0x0, symName: '-[HTTPRequest send:]', symObjAddr: 0x12E, symBinAddr: 0x100001056, symSize: 0x379 }
+  - { offset: 0x165D, size: 0x8, addend: 0x0, symName: '+[HTTPRequest formDataForFileContents:withName:]', symObjAddr: 0x4A7, symBinAddr: 0x1000013CF, symSize: 0x8E }
+  - { offset: 0x1769, size: 0x8, addend: 0x0, symName: '+[HTTPRequest formDataForFile:withName:]', symObjAddr: 0x535, symBinAddr: 0x10000145D, symSize: 0x3F }
+  - { offset: 0x17E4, size: 0x8, addend: 0x0, symName: '+[HTTPRequest formDataForKey:value:]', symObjAddr: 0x574, symBinAddr: 0x10000149C, symSize: 0x51 }
+  - { offset: 0x1897, size: 0x8, addend: 0x0, symName: '+[HTTPRequest appendFileToBodyData:withName:withFileOrData:]', symObjAddr: 0x5C5, symBinAddr: 0x1000014ED, symSize: 0x83 }
+  - { offset: 0x192C, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0x648, symBinAddr: 0x100001570, symSize: 0x17 }
+  - { offset: 0x1952, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0x65F, symBinAddr: 0x100001587, symSize: 0x13 }
+  - { offset: 0x196F, size: 0x8, addend: 0x0, symName: ___SendSynchronousNSURLRequest_block_invoke, symObjAddr: 0x672, symBinAddr: 0x10000159A, symSize: 0x7A }
+  - { offset: 0x1A73, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32o40r48r56r, symObjAddr: 0x6EC, symBinAddr: 0x100001614, symSize: 0x5C }
+  - { offset: 0x1A99, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32o40r48r56r, symObjAddr: 0x748, symBinAddr: 0x100001670, symSize: 0x47 }
+  - { offset: 0x1DBB, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload multipartBoundary]', symObjAddr: 0x0, symBinAddr: 0x1000016B7, symSize: 0x3E }
+  - { offset: 0x2276, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload multipartBoundary]', symObjAddr: 0x0, symBinAddr: 0x1000016B7, symSize: 0x3E }
+  - { offset: 0x22D6, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload formDataForKey:value:]', symObjAddr: 0x3E, symBinAddr: 0x1000016F5, symSize: 0x9E }
+  - { offset: 0x23DB, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload appendBoundaryData:]', symObjAddr: 0xDC, symBinAddr: 0x100001793, symSize: 0x61 }
+  - { offset: 0x245F, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload initWithURL:]', symObjAddr: 0x13D, symBinAddr: 0x1000017F4, symSize: 0x77 }
+  - { offset: 0x24BF, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload dealloc]', symObjAddr: 0x1B4, symBinAddr: 0x10000186B, symSize: 0x66 }
+  - { offset: 0x2510, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload setParameters:]', symObjAddr: 0x21A, symBinAddr: 0x1000018D1, symSize: 0x45 }
+  - { offset: 0x256C, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload parameters]', symObjAddr: 0x25F, symBinAddr: 0x100001916, symSize: 0x11 }
+  - { offset: 0x259E, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload addFileAtPath:name:]', symObjAddr: 0x270, symBinAddr: 0x100001927, symSize: 0x1D }
+  - { offset: 0x2602, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload addFileContents:name:]', symObjAddr: 0x28D, symBinAddr: 0x100001944, symSize: 0x1D }
+  - { offset: 0x2666, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload files]', symObjAddr: 0x2AA, symBinAddr: 0x100001961, symSize: 0x11 }
+  - { offset: 0x2698, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload HTTPMethod]', symObjAddr: 0x2BB, symBinAddr: 0x100001972, symSize: 0xD }
+  - { offset: 0x26C8, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload contentType]', symObjAddr: 0x2C8, symBinAddr: 0x10000197F, symSize: 0x30 }
+  - { offset: 0x2707, size: 0x8, addend: 0x0, symName: '-[HTTPMultipartUpload bodyData]', symObjAddr: 0x2F8, symBinAddr: 0x1000019AF, symSize: 0x2E1 }
+  - { offset: 0x29E6, size: 0x8, addend: 0x0, symName: '-[NSView(ResizabilityExtentions) breakpad_shiftVertically:]', symObjAddr: 0x0, symBinAddr: 0x100001C90, symSize: 0x77 }
+  - { offset: 0x29FF, size: 0x8, addend: 0x0, symName: _kUserCommentsMaxLength, symObjAddr: 0x1AA4, symBinAddr: 0x100007DE4, symSize: 0x0 }
+  - { offset: 0x2A20, size: 0x8, addend: 0x0, symName: _kEmailMaxLength, symObjAddr: 0x1AA8, symBinAddr: 0x100007DE8, symSize: 0x0 }
+  - { offset: 0x2A29, size: 0x8, addend: 0x0, symName: '-[NSButton(ResizabilityExtentions) breakpad_smartSizeToFit]', symObjAddr: 0x32B, symBinAddr: 0x100001FBB, symSize: 0xEF }
+  - { offset: 0x7256, size: 0x8, addend: 0x0, symName: '-[NSView(ResizabilityExtentions) breakpad_shiftVertically:]', symObjAddr: 0x0, symBinAddr: 0x100001C90, symSize: 0x77 }
+  - { offset: 0x72B6, size: 0x8, addend: 0x0, symName: '-[NSView(ResizabilityExtentions) breakpad_shiftHorizontally:]', symObjAddr: 0x77, symBinAddr: 0x100001D07, symSize: 0x76 }
+  - { offset: 0x7316, size: 0x8, addend: 0x0, symName: '-[NSWindow(ResizabilityExtentions) breakpad_adjustHeight:]', symObjAddr: 0xED, symBinAddr: 0x100001D7D, symSize: 0xE7 }
+  - { offset: 0x7459, size: 0x8, addend: 0x0, symName: '-[NSTextField(ResizabilityExtentions) breakpad_adjustHeightToFit]', symObjAddr: 0x1D4, symBinAddr: 0x100001E64, symSize: 0xD6 }
+  - { offset: 0x7539, size: 0x8, addend: 0x0, symName: '-[NSTextField(ResizabilityExtentions) breakpad_adjustWidthToFit]', symObjAddr: 0x2AA, symBinAddr: 0x100001F3A, symSize: 0x81 }
+  - { offset: 0x75CB, size: 0x8, addend: 0x0, symName: '-[Reporter initWithConfigFile:]', symObjAddr: 0x41A, symBinAddr: 0x1000020AA, symSize: 0x84 }
+  - { offset: 0x7632, size: 0x8, addend: 0x0, symName: '-[Reporter askUserPermissionToSend]', symObjAddr: 0x49E, symBinAddr: 0x10000212E, symSize: 0x21F }
+  - { offset: 0x78FC, size: 0x8, addend: 0x0, symName: '-[Reporter configureAlertWindowIncludingEmail:]', symObjAddr: 0x6BD, symBinAddr: 0x10000234D, symSize: 0x4D1 }
+  - { offset: 0x7D24, size: 0x8, addend: 0x0, symName: '-[Reporter removeEmailPrompt]', symObjAddr: 0xB8E, symBinAddr: 0x10000281E, symSize: 0x91 }
+  - { offset: 0x7DAA, size: 0x8, addend: 0x0, symName: '-[Reporter runModalWindow:withTimeout:]', symObjAddr: 0xC1F, symBinAddr: 0x1000028AF, symSize: 0x94 }
+  - { offset: 0x7E61, size: 0x8, addend: 0x0, symName: '-[Reporter sendReport:]', symObjAddr: 0xCB3, symBinAddr: 0x100002943, symSize: 0x52 }
+  - { offset: 0x7ECC, size: 0x8, addend: 0x0, symName: '-[Reporter cancel:]', symObjAddr: 0xD05, symBinAddr: 0x100002995, symSize: 0x3B }
+  - { offset: 0x7F2D, size: 0x8, addend: 0x0, symName: '-[Reporter showPrivacyPolicy:]', symObjAddr: 0xD40, symBinAddr: 0x1000029D0, symSize: 0x7E }
+  - { offset: 0x7FBA, size: 0x8, addend: 0x0, symName: '-[Reporter control:textView:doCommandBySelector:]', symObjAddr: 0xDBE, symBinAddr: 0x100002A4E, symSize: 0x6E }
+  - { offset: 0x805D, size: 0x8, addend: 0x0, symName: '-[Reporter controlTextDidBeginEditing:]', symObjAddr: 0xE2C, symBinAddr: 0x100002ABC, symSize: 0x3C }
+  - { offset: 0x80B0, size: 0x8, addend: 0x0, symName: '-[Reporter updateSecondsLeftInDialogDisplay:]', symObjAddr: 0xE68, symBinAddr: 0x100002AF8, symSize: 0x18E }
+  - { offset: 0x81B2, size: 0x8, addend: 0x0, symName: '-[Reporter commentsValue]', symObjAddr: 0xFF6, symBinAddr: 0x100002C86, symSize: 0x1A }
+  - { offset: 0x81F2, size: 0x8, addend: 0x0, symName: '-[Reporter setCommentsValue:]', symObjAddr: 0x1010, symBinAddr: 0x100002CA0, symSize: 0x3B }
+  - { offset: 0x8250, size: 0x8, addend: 0x0, symName: '-[Reporter emailValue]', symObjAddr: 0x104B, symBinAddr: 0x100002CDB, symSize: 0x1A }
+  - { offset: 0x8290, size: 0x8, addend: 0x0, symName: '-[Reporter setEmailValue:]', symObjAddr: 0x1065, symBinAddr: 0x100002CF5, symSize: 0x3B }
+  - { offset: 0x82EE, size: 0x8, addend: 0x0, symName: '-[Reporter countdownMessage]', symObjAddr: 0x10A0, symBinAddr: 0x100002D30, symSize: 0x1A }
+  - { offset: 0x832E, size: 0x8, addend: 0x0, symName: '-[Reporter setCountdownMessage:]', symObjAddr: 0x10BA, symBinAddr: 0x100002D4A, symSize: 0x3B }
+  - { offset: 0x838C, size: 0x8, addend: 0x0, symName: '-[Reporter reportIntervalElapsed]', symObjAddr: 0x10F5, symBinAddr: 0x100002D85, symSize: 0x163 }
+  - { offset: 0x8567, size: 0x8, addend: 0x0, symName: '-[Reporter isOnDemand]', symObjAddr: 0x1258, symBinAddr: 0x100002EE8, symSize: 0x4C }
+  - { offset: 0x85BD, size: 0x8, addend: 0x0, symName: '-[Reporter shouldSubmitSilently]', symObjAddr: 0x12A4, symBinAddr: 0x100002F34, symSize: 0x4C }
+  - { offset: 0x8613, size: 0x8, addend: 0x0, symName: '-[Reporter shouldRequestComments]', symObjAddr: 0x12F0, symBinAddr: 0x100002F80, symSize: 0x4C }
+  - { offset: 0x8669, size: 0x8, addend: 0x0, symName: '-[Reporter shouldRequestEmail]', symObjAddr: 0x133C, symBinAddr: 0x100002FCC, symSize: 0x4C }
+  - { offset: 0x86BF, size: 0x8, addend: 0x0, symName: '-[Reporter shortDialogMessage]', symObjAddr: 0x1388, symBinAddr: 0x100003018, symSize: 0xF6 }
+  - { offset: 0x8782, size: 0x8, addend: 0x0, symName: '-[Reporter explanatoryDialogText]', symObjAddr: 0x147E, symBinAddr: 0x10000310E, symSize: 0x17E }
+  - { offset: 0x88EA, size: 0x8, addend: 0x0, symName: '-[Reporter messageTimeout]', symObjAddr: 0x15FC, symBinAddr: 0x10000328C, symSize: 0x7C }
+  - { offset: 0x8950, size: 0x8, addend: 0x0, symName: '-[Reporter report]', symObjAddr: 0x1678, symBinAddr: 0x100003308, symSize: 0x19 }
+  - { offset: 0x898C, size: 0x8, addend: 0x0, symName: '-[Reporter dealloc]', symObjAddr: 0x1691, symBinAddr: 0x100003321, symSize: 0x3E }
+  - { offset: 0x89C8, size: 0x8, addend: 0x0, symName: '-[Reporter awakeFromNib]', symObjAddr: 0x16CF, symBinAddr: 0x10000335F, symSize: 0x45 }
+  - { offset: 0x8A24, size: 0x8, addend: 0x0, symName: '-[LengthLimitingTextField setMaximumLength:]', symObjAddr: 0x1714, symBinAddr: 0x1000033A4, symSize: 0x11 }
+  - { offset: 0x8A61, size: 0x8, addend: 0x0, symName: '-[LengthLimitingTextField textView:shouldChangeTextInRange:replacementString:]', symObjAddr: 0x1725, symBinAddr: 0x1000033B5, symSize: 0x81 }
+  - { offset: 0x8AFE, size: 0x8, addend: 0x0, symName: '-[LengthLimitingTextField performKeyEquivalent:]', symObjAddr: 0x17A6, symBinAddr: 0x100003436, symSize: 0x130 }
+  - { offset: 0x8C31, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x18D6, symBinAddr: 0x100003566, symSize: 0x134 }
+  - { offset: 0xA189, size: 0x8, addend: 0x0, symName: '+[GTMLogger sharedLogger]', symObjAddr: 0x0, symBinAddr: 0x10000369C, symSize: 0x6D }
+  - { offset: 0xA1A2, size: 0x8, addend: 0x0, symName: _gSharedLogger, symObjAddr: 0xC778, symBinAddr: 0x10000D1C0, symSize: 0x0 }
+  - { offset: 0xAA01, size: 0x8, addend: 0x0, symName: '+[GTMLogger sharedLogger]', symObjAddr: 0x0, symBinAddr: 0x10000369C, symSize: 0x6D }
+  - { offset: 0xAA5D, size: 0x8, addend: 0x0, symName: '+[GTMLogger setSharedLogger:]', symObjAddr: 0x6D, symBinAddr: 0x100003709, symSize: 0x4D }
+  - { offset: 0xAAAE, size: 0x8, addend: 0x0, symName: '+[GTMLogger standardLogger]', symObjAddr: 0xBA, symBinAddr: 0x100003756, symSize: 0xA4 }
+  - { offset: 0xAB57, size: 0x8, addend: 0x0, symName: '+[GTMLogger standardLoggerWithStderr]', symObjAddr: 0x15E, symBinAddr: 0x1000037FA, symSize: 0x62 }
+  - { offset: 0xABE9, size: 0x8, addend: 0x0, symName: '+[GTMLogger standardLoggerWithStdoutAndStderr]', symObjAddr: 0x1C0, symBinAddr: 0x10000385C, symSize: 0x185 }
+  - { offset: 0xAD66, size: 0x8, addend: 0x0, symName: '+[GTMLogger standardLoggerWithPath:]', symObjAddr: 0x345, symBinAddr: 0x1000039E1, symSize: 0x76 }
+  - { offset: 0xAE2C, size: 0x8, addend: 0x0, symName: '+[GTMLogger loggerWithWriter:formatter:filter:]', symObjAddr: 0x3BB, symBinAddr: 0x100003A57, symSize: 0x43 }
+  - { offset: 0xAEAB, size: 0x8, addend: 0x0, symName: '+[GTMLogger logger]', symObjAddr: 0x3FE, symBinAddr: 0x100003A9A, symSize: 0x12 }
+  - { offset: 0xAEDF, size: 0x8, addend: 0x0, symName: '-[GTMLogger init]', symObjAddr: 0x410, symBinAddr: 0x100003AAC, symSize: 0x19 }
+  - { offset: 0xAF33, size: 0x8, addend: 0x0, symName: '-[GTMLogger initWithWriter:formatter:filter:]', symObjAddr: 0x429, symBinAddr: 0x100003AC5, symSize: 0x8C }
+  - { offset: 0xAFDC, size: 0x8, addend: 0x0, symName: '-[GTMLogger dealloc]', symObjAddr: 0x4B5, symBinAddr: 0x100003B51, symSize: 0x5E }
+  - { offset: 0xB046, size: 0x8, addend: 0x0, symName: '-[GTMLogger writer]', symObjAddr: 0x513, symBinAddr: 0x100003BAF, symSize: 0x17 }
+  - { offset: 0xB085, size: 0x8, addend: 0x0, symName: '-[GTMLogger setWriter:]', symObjAddr: 0x52A, symBinAddr: 0x100003BC6, symSize: 0x8A }
+  - { offset: 0xB105, size: 0x8, addend: 0x0, symName: '-[GTMLogger formatter]', symObjAddr: 0x5B4, symBinAddr: 0x100003C50, symSize: 0x17 }
+  - { offset: 0xB144, size: 0x8, addend: 0x0, symName: '-[GTMLogger setFormatter:]', symObjAddr: 0x5CB, symBinAddr: 0x100003C67, symSize: 0x79 }
+  - { offset: 0xB1AE, size: 0x8, addend: 0x0, symName: '-[GTMLogger filter]', symObjAddr: 0x644, symBinAddr: 0x100003CE0, symSize: 0x17 }
+  - { offset: 0xB1ED, size: 0x8, addend: 0x0, symName: '-[GTMLogger setFilter:]', symObjAddr: 0x65B, symBinAddr: 0x100003CF7, symSize: 0x79 }
+  - { offset: 0xB257, size: 0x8, addend: 0x0, symName: '-[GTMLogger logDebug:]', symObjAddr: 0x6D4, symBinAddr: 0x100003D70, symSize: 0xAC }
+  - { offset: 0xB2C1, size: 0x8, addend: 0x0, symName: '-[GTMLogger logInfo:]', symObjAddr: 0x780, symBinAddr: 0x100003E1C, symSize: 0xAC }
+  - { offset: 0xB32B, size: 0x8, addend: 0x0, symName: '-[GTMLogger logError:]', symObjAddr: 0x82C, symBinAddr: 0x100003EC8, symSize: 0xAC }
+  - { offset: 0xB398, size: 0x8, addend: 0x0, symName: '-[GTMLogger logAssert:]', symObjAddr: 0x8D8, symBinAddr: 0x100003F74, symSize: 0xAC }
+  - { offset: 0xB405, size: 0x8, addend: 0x0, symName: '-[GTMLogger(GTMLoggerMacroHelpers) logFuncDebug:msg:]', symObjAddr: 0x984, symBinAddr: 0x100004020, symSize: 0xA0 }
+  - { offset: 0xB47D, size: 0x8, addend: 0x0, symName: '-[GTMLogger(GTMLoggerMacroHelpers) logFuncInfo:msg:]', symObjAddr: 0xA24, symBinAddr: 0x1000040C0, symSize: 0xA0 }
+  - { offset: 0xB4F5, size: 0x8, addend: 0x0, symName: '-[GTMLogger(GTMLoggerMacroHelpers) logFuncError:msg:]', symObjAddr: 0xAC4, symBinAddr: 0x100004160, symSize: 0xA0 }
+  - { offset: 0xB56D, size: 0x8, addend: 0x0, symName: '-[GTMLogger(GTMLoggerMacroHelpers) logFuncAssert:msg:]', symObjAddr: 0xB64, symBinAddr: 0x100004200, symSize: 0xA0 }
+  - { offset: 0xB5E5, size: 0x8, addend: 0x0, symName: '-[GTMLogger(PrivateMethods) logInternalFunc:format:valist:level:]', symObjAddr: 0xC04, symBinAddr: 0x1000042A0, symSize: 0xB3 }
+  - { offset: 0xB6EF, size: 0x8, addend: 0x0, symName: '+[NSFileHandle(GTMFileHandleLogWriter) fileHandleForLoggingAtPath:mode:]', symObjAddr: 0xCB7, symBinAddr: 0x100004353, symSize: 0x70 }
+  - { offset: 0xB7D4, size: 0x8, addend: 0x0, symName: '-[NSFileHandle(GTMFileHandleLogWriter) logMessage:level:]', symObjAddr: 0xD27, symBinAddr: 0x1000043C3, symSize: 0x8D }
+  - { offset: 0xB886, size: 0x8, addend: 0x0, symName: '-[NSArray(GTMArrayCompositeLogWriter) logMessage:level:]', symObjAddr: 0xDB4, symBinAddr: 0x100004450, symSize: 0x186 }
+  - { offset: 0xB933, size: 0x8, addend: 0x0, symName: '-[GTMLogger(GTMLoggerLogWriter) logMessage:level:]', symObjAddr: 0xF3A, symBinAddr: 0x1000045D6, symSize: 0x34 }
+  - { offset: 0xB98D, size: 0x8, addend: 0x0, symName: '-[GTMLogBasicFormatter prettyNameForFunc:]', symObjAddr: 0xF6E, symBinAddr: 0x10000460A, symSize: 0xCA }
+  - { offset: 0xBA63, size: 0x8, addend: 0x0, symName: '-[GTMLogBasicFormatter stringForFunc:withFormat:valist:level:]', symObjAddr: 0x1038, symBinAddr: 0x1000046D4, symSize: 0x4C }
+  - { offset: 0xBAE4, size: 0x8, addend: 0x0, symName: '-[GTMLogStandardFormatter init]', symObjAddr: 0x1084, symBinAddr: 0x100004720, symSize: 0x10B }
+  - { offset: 0xBB8E, size: 0x8, addend: 0x0, symName: '-[GTMLogStandardFormatter dealloc]', symObjAddr: 0x118F, symBinAddr: 0x10000482B, symSize: 0x58 }
+  - { offset: 0xBBD5, size: 0x8, addend: 0x0, symName: '-[GTMLogStandardFormatter stringForFunc:withFormat:valist:level:]', symObjAddr: 0x11E7, symBinAddr: 0x100004883, symSize: 0x13C }
+  - { offset: 0xBD87, size: 0x8, addend: 0x0, symName: '-[GTMLogLevelFilter filterAllowsMessage:level:]', symObjAddr: 0x1323, symBinAddr: 0x1000049BF, symSize: 0x15D }
+  - { offset: 0xBEAF, size: 0x8, addend: 0x0, symName: '-[GTMLogNoFilter filterAllowsMessage:level:]', symObjAddr: 0x1480, symBinAddr: 0x100004B1C, symSize: 0xB }
+  - { offset: 0xBEF8, size: 0x8, addend: 0x0, symName: '-[GTMLogAllowedLevelFilter initWithAllowedLevels:]', symObjAddr: 0x148B, symBinAddr: 0x100004B27, symSize: 0x8D }
+  - { offset: 0xBF77, size: 0x8, addend: 0x0, symName: '-[GTMLogAllowedLevelFilter init]', symObjAddr: 0x1518, symBinAddr: 0x100004BB4, symSize: 0x3F }
+  - { offset: 0xBFCD, size: 0x8, addend: 0x0, symName: '-[GTMLogAllowedLevelFilter dealloc]', symObjAddr: 0x1557, symBinAddr: 0x100004BF3, symSize: 0x3B }
+  - { offset: 0xC009, size: 0x8, addend: 0x0, symName: '-[GTMLogAllowedLevelFilter filterAllowsMessage:level:]', symObjAddr: 0x1592, symBinAddr: 0x100004C2E, symSize: 0x18 }
+  - { offset: 0xC06B, size: 0x8, addend: 0x0, symName: '-[GTMLogMininumLevelFilter initWithMinimumLevel:]', symObjAddr: 0x15AA, symBinAddr: 0x100004C46, symSize: 0x54 }
+  - { offset: 0xC0C3, size: 0x8, addend: 0x0, symName: '-[GTMLogMaximumLevelFilter initWithMaximumLevel:]', symObjAddr: 0x15FE, symBinAddr: 0x100004C9A, symSize: 0x4D }
+  - { offset: 0xC240, size: 0x8, addend: 0x0, symName: '-[Uploader initWithConfigFile:]', symObjAddr: 0x0, symBinAddr: 0x100004CE7, symSize: 0x38 }
+  - { offset: 0xC259, size: 0x8, addend: 0x0, symName: _kGoogleServerType, symObjAddr: 0x21E8, symBinAddr: 0x1000090A8, symSize: 0x0 }
+  - { offset: 0xC2D1, size: 0x8, addend: 0x0, symName: _kSocorroServerType, symObjAddr: 0x21F0, symBinAddr: 0x1000090B0, symSize: 0x0 }
+  - { offset: 0xC2E6, size: 0x8, addend: 0x0, symName: _kDefaultServerType, symObjAddr: 0x21F8, symBinAddr: 0x1000090B8, symSize: 0x0 }
+  - { offset: 0xC5EC, size: 0x8, addend: 0x0, symName: '-[Uploader initWithConfigFile:]', symObjAddr: 0x0, symBinAddr: 0x100004CE7, symSize: 0x38 }
+  - { offset: 0xC661, size: 0x8, addend: 0x0, symName: __ZN12_GLOBAL__N_121readConfigurationDataEPKc, symObjAddr: 0x38, symBinAddr: 0x100004D1F, symSize: 0x1D9 }
+  - { offset: 0xC942, size: 0x8, addend: 0x0, symName: __ZN12_GLOBAL__N_110readStringEi, symObjAddr: 0x1729, symBinAddr: 0x100006410, symSize: 0xCD }
+  - { offset: 0xCD2B, size: 0x8, addend: 0x0, symName: '-[Uploader initWithConfig:]', symObjAddr: 0x211, symBinAddr: 0x100004EF8, symSize: 0xD5 }
+  - { offset: 0xCE06, size: 0x8, addend: 0x0, symName: '+[Uploader readConfigurationDataFromFile:]', symObjAddr: 0x2E6, symBinAddr: 0x100004FCD, symSize: 0x1D }
+  - { offset: 0xCE66, size: 0x8, addend: 0x0, symName: '-[Uploader translateConfigurationData:]', symObjAddr: 0x303, symBinAddr: 0x100004FEA, symSize: 0x192 }
+  - { offset: 0xD026, size: 0x8, addend: 0x0, symName: '-[Uploader clientID]', symObjAddr: 0x495, symBinAddr: 0x10000517C, symSize: 0xD8 }
+  - { offset: 0xD165, size: 0x8, addend: 0x0, symName: '-[Uploader readLogFileData]', symObjAddr: 0x56D, symBinAddr: 0x100005254, symSize: 0x48E }
+  - { offset: 0xD5BF, size: 0x8, addend: 0x0, symName: '-[Uploader readMinidumpData]', symObjAddr: 0x9FB, symBinAddr: 0x1000056E2, symSize: 0x148 }
+  - { offset: 0xD94C, size: 0x8, addend: 0x0, symName: '-[Uploader createServerParameterDictionaries]', symObjAddr: 0xB43, symBinAddr: 0x10000582A, symSize: 0x1B3 }
+  - { offset: 0xDA8B, size: 0x8, addend: 0x0, symName: '-[Uploader dictionaryForServerType:]', symObjAddr: 0xCF6, symBinAddr: 0x1000059DD, symSize: 0x4E }
+  - { offset: 0xDAE8, size: 0x8, addend: 0x0, symName: '-[Uploader urlParameterDictionary]', symObjAddr: 0xD44, symBinAddr: 0x100005A2B, symSize: 0x3C }
+  - { offset: 0xDB45, size: 0x8, addend: 0x0, symName: '-[Uploader populateServerDictionary:]', symObjAddr: 0xD80, symBinAddr: 0x100005A67, symSize: 0x132 }
+  - { offset: 0xDD03, size: 0x8, addend: 0x0, symName: '-[Uploader addServerParameter:forKey:]', symObjAddr: 0xEB2, symBinAddr: 0x100005B99, symSize: 0x16 }
+  - { offset: 0xDD6D, size: 0x8, addend: 0x0, symName: '-[Uploader handleNetworkResponse:withError:]', symObjAddr: 0xEC8, symBinAddr: 0x100005BAF, symSize: 0x1F8 }
+  - { offset: 0xE005, size: 0x8, addend: 0x0, symName: '-[Uploader queryItemWithName:forParamKey:]', symObjAddr: 0x10C0, symBinAddr: 0x100005DA7, symSize: 0x6C }
+  - { offset: 0xE0BA, size: 0x8, addend: 0x0, symName: '-[Uploader setUploadCompletionBlock:]', symObjAddr: 0x112C, symBinAddr: 0x100005E13, symSize: 0xA }
+  - { offset: 0xE0FA, size: 0x8, addend: 0x0, symName: '-[Uploader report]', symObjAddr: 0x1136, symBinAddr: 0x100005E1D, symSize: 0x32A }
+  - { offset: 0xE428, size: 0x8, addend: 0x0, symName: '-[Uploader uploadData:name:]', symObjAddr: 0x1460, symBinAddr: 0x100006147, symSize: 0x109 }
+  - { offset: 0xE56D, size: 0x8, addend: 0x0, symName: '-[Uploader logUploadWithID:]', symObjAddr: 0x1569, symBinAddr: 0x100006250, symSize: 0x149 }
+  - { offset: 0xE6F4, size: 0x8, addend: 0x0, symName: '-[Uploader parameters]', symObjAddr: 0x16B2, symBinAddr: 0x100006399, symSize: 0xA }
+  - { offset: 0xE729, size: 0x8, addend: 0x0, symName: '-[Uploader dealloc]', symObjAddr: 0x16BC, symBinAddr: 0x1000063A3, symSize: 0x6D }
+...

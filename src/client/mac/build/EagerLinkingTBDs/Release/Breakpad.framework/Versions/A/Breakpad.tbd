@@ -1,0 +1,144 @@
+{
+  "main_library": {
+    "exported_symbols": [
+      {
+        "data": {
+          "global": [
+            "_gKeyValueAllocator",
+            "_gMasterAllocator",
+            "_gDictionaryMutex",
+            "_gBreakpadAllocator",
+            "__ZN15google_breakpad16s_exception_maskE"
+          ],
+          "objc_class": [
+            "HTTPMultipartUpload",
+            "HTTPSimplePostRequest",
+            "SymbolCollectorClient",
+            "HTTPRequest",
+            "HTTPPutRequest",
+            "HTTPGetRequest",
+            "UploadURLResponse"
+          ],
+          "objc_ivar": [
+            "HTTPSimplePostRequest.body_",
+            "HTTPRequest.URL_",
+            "HTTPPutRequest.file_",
+            "HTTPMultipartUpload.files_",
+            "HTTPRequest.response_",
+            "HTTPMultipartUpload.parameters_",
+            "UploadURLResponse.uploadKey_",
+            "UploadURLResponse.uploadURL_",
+            "HTTPSimplePostRequest.contentType_",
+            "HTTPMultipartUpload.boundary_"
+          ]
+        },
+        "text": {
+          "global": [
+            "__ZN8Breakpad8KeyValueEP8NSString",
+            "__ZN15google_breakpad16ExceptionHandler12UpdateNextIDEv",
+            "_BreakpadAddUploadParameter",
+            "__ZN15google_breakpad16ExceptionHandler13SignalHandlerEiP9__siginfoPv",
+            "__ZN14OnDemandServer6CreateEPKcS1_bPi",
+            "_BreakpadKeyValue",
+            "__ZN15google_breakpad16ExceptionHandler14InstallHandlerEv",
+            "_BreakpadRemoveKeyValue",
+            "__ZN15google_breakpad16ExceptionHandler16UninstallHandlerEb",
+            "__ZN24ProtectedMemoryAllocator8AllocateEm",
+            "_BreakpadSetKeyValue",
+            "__ZN15google_breakpad16ExceptionHandlerC2EPFbPviiijES1_b",
+            "__ZN15google_breakpad10ConfigFile9WriteDataEPKvm",
+            "__ZN24ProtectedMemoryAllocator7ProtectEv",
+            "__ZN15google_breakpad19breakpad_exc_serverEP17mach_msg_header_tS1_",
+            "__ZN15google_breakpad21CrashGenerationServer5StartEv",
+            "__ZN15google_breakpad16ExceptionHandlerC1EPFbPviiijES1_b",
+            "__ZN15google_breakpad16ForwardExceptionEjjiPij",
+            "__ZN8Breakpad22InitializeOutOfProcessEP12NSDictionary",
+            "__ZN14OnDemandServerD2Ev",
+            "__ZN24ProtectedMemoryAllocator9UnprotectEv",
+            "__ZN15google_breakpad21CrashGenerationServerC2EPKcPFbPvES3_PFvS3_RKNS_10ClientInfoERKNSt3__112basic_stringIcNS9_11char_traitsIcEENS9_9allocatorIcEEEEES3_PFvS3_S8_ES3_bSH_",
+            "_catch_exception_raise",
+            "__ZN15google_breakpad21CrashGenerationServerC1EPKcPFbPvES3_PFvS3_RKNS_10ClientInfoERKNSt3__112basic_stringIcNS9_11char_traitsIcEENS9_9allocatorIcEEEEES3_PFvS3_S8_ES3_bSH_",
+            "__ZN15google_breakpad21CrashGenerationServerD2Ev",
+            "__ZN14OnDemandServer14LaunchOnDemandEv",
+            "__ZN15google_breakpad14LaunchReporterEPKcS1_",
+            "__ZN14OnDemandServer10InitializeEPKcS1_b",
+            "__ZN24ProtectedMemoryAllocatorD2Ev",
+            "__ZN15google_breakpad21CrashGenerationServer15WaitForMessagesEPv",
+            "_BreakpadGenerateAndSendReport",
+            "__ZN15google_breakpad16ExceptionHandlerC2ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEPFbPvEPFbPKcSE_SA_bESA_bSE_",
+            "__ZN8Breakpad14HandleMinidumpEPKcS1_",
+            "__ZN15google_breakpad10ConfigFile25AppendCrashTimeParametersEPKc",
+            "__ZN15google_breakpad16ExceptionHandler14WaitForMessageEPv",
+            "__ZN15google_breakpad21CrashGenerationClient23RequestDumpForExceptionEiiij",
+            "__ZN8Breakpad21GenerateAndSendReportEv",
+            "_main",
+            "__Z19GetArchInfoFromNamePKc",
+            "_BreakpadCreate",
+            "__ZN15google_breakpad16ExceptionHandlerD2Ev",
+            "__ZN8Breakpad15HandleExceptionEiiij",
+            "__ZN15google_breakpad16ExceptionHandler13WriteMinidumpEb",
+            "__ZN15google_breakpad16ExceptionHandler26SendMessageToHandlerThreadENS_20HandlerThreadMessageE",
+            "__ZN8Breakpad19InitializeInProcessEP12NSDictionary",
+            "_BreakpadRemoveUploadParameter",
+            "__ZN15google_breakpad16ExceptionHandler5SetupEb",
+            "__ZN15google_breakpad16ExceptionHandler8TeardownEv",
+            "__ZN8BreakpadD2Ev",
+            "_PercentEncodeNSString",
+            "__ZN8Breakpad22HandleMinidumpCallbackEPKcS1_Pvb",
+            "_GetResourcePath",
+            "__ZN15google_breakpad21CrashGenerationServer4StopEv",
+            "__ZN24ProtectedMemoryAllocatorD1Ev",
+            "__ZN15google_breakpad10ConfigFile18AppendConfigStringEPKcS2_",
+            "__ZN8Breakpad17ExtractParametersEP12NSDictionary",
+            "_BreakpadAddLogFile",
+            "__ZN8Breakpad10InitializeEP12NSDictionary",
+            "__ZN8Breakpad11SetKeyValueEP8NSStringS1_",
+            "__ZN8Breakpad30ExceptionHandlerDirectCallbackEPviiij",
+            "__ZN8BreakpadD1Ev",
+            "__Z16GetLocalArchInfov",
+            "_BreakpadRelease",
+            "__ZN15google_breakpad16ExceptionHandlerD1Ev",
+            "__Z18GetNameFromCPUTypeii",
+            "__ZN15google_breakpad16ExceptionHandler13WriteMinidumpERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEbPFbPKcSB_PvbESC_",
+            "__ZN15google_breakpad25EnsureDirectoryPathExistsEP8NSString",
+            "__ZN15google_breakpad16ExceptionHandler14SuspendThreadsEv",
+            "__ZN15google_breakpad10ConfigFile16AppendConfigDataEPKcPKvm",
+            "__ZN15google_breakpad16ExceptionHandlerC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEPFbPvEPFbPKcSE_SA_bESA_bSE_",
+            "__ZN15google_breakpad10ConfigFile9WriteFileEPKcPKNS_16NonAllocatingMapILm256ELm256ELm64EEES2_S2_",
+            "__ZN8Breakpad14RemoveKeyValueEP8NSString",
+            "__ZN15google_breakpad16ExceptionHandler13ResumeThreadsEv",
+            "__ZN15google_breakpad21CrashGenerationServer17WaitForOneMessageEv",
+            "__ZN14OnDemandServerD1Ev",
+            "__ZN24ProtectedMemoryAllocatorC2Em",
+            "_BreakpadSetFilterCallback",
+            "__ZN15google_breakpad22ConvertOldARM64ContextERK21MDRawContextARM64_OldP17MDRawContextARM64",
+            "__ZN14OnDemandServer10UnregisterEv",
+            "__ZN15google_breakpad16ExceptionHandler26WriteMinidumpWithExceptionEiiiP19__darwin_ucontext64jbb",
+            "__ZN24ProtectedMemoryAllocatorC1Em",
+            "__ZN15google_breakpad16ExceptionHandler21WriteMinidumpForChildEjjRKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEPFbPKcSB_PvbESC_",
+            "__ZN15google_breakpad21CrashGenerationServerD1Ev"
+          ]
+        }
+      }
+    ],
+    "flags": [
+      {
+        "attributes": [
+          "not_app_extension_safe"
+        ]
+      }
+    ],
+    "install_names": [
+      {
+        "name": "@executable_path/../Frameworks/Breakpad.framework/Versions/A/Breakpad"
+      }
+    ],
+    "target_info": [
+      {
+        "min_deployment": "11",
+        "target": "arm64-macos"
+      }
+    ]
+  },
+  "tapi_tbd_version": 5
+}

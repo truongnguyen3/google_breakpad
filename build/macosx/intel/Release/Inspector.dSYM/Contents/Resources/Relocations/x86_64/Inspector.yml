@@ -1,0 +1,34 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/truong.nguyen3/Documents/_work_samples/breakpad/build/macosx/intel/Release/Inspector'
+relocations:
+  - { offset: 0x27, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad9Inspector7InspectEPKc, symObjAddr: 0x0, symBinAddr: 0x10000177A, symSize: 0xE4 }
+  - { offset: 0x55E5, size: 0x8, addend: 0x0, symName: __ZNSt3__120__throw_length_errorB8ne180100EPKc, symObjAddr: 0xA62, symBinAddr: 0x1000021DC, symSize: 0x4C }
+  - { offset: 0x7D52, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad9Inspector7InspectEPKc, symObjAddr: 0x0, symBinAddr: 0x10000177A, symSize: 0xE4 }
+  - { offset: 0x7EAF, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad9Inspector18ResetBootstrapPortEv, symObjAddr: 0xE4, symBinAddr: 0x10000185E, symSize: 0xC2 }
+  - { offset: 0x7FAA, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad9Inspector12ReadMessagesEv, symObjAddr: 0x1B8, symBinAddr: 0x100001932, symSize: 0x1F8 }
+  - { offset: 0x81B6, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad9Inspector11InspectTaskEv, symObjAddr: 0x3B0, symBinAddr: 0x100001B2A, symSize: 0x274 }
+  - { offset: 0x8499, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad9Inspector19SendAcknowledgementEv, symObjAddr: 0x624, symBinAddr: 0x100001D9E, symSize: 0x80 }
+  - { offset: 0x84FF, size: 0x8, addend: 0x0, symName: __ZNK15google_breakpad16NonAllocatingMapILm256ELm256ELm64EE14GetValueForKeyEPKc, symObjAddr: 0x6A4, symBinAddr: 0x100001E1E, symSize: 0x6C }
+  - { offset: 0x858B, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad9Inspector15ServiceCheckOutEPKc, symObjAddr: 0x710, symBinAddr: 0x100001E8A, symSize: 0x86 }
+  - { offset: 0x8710, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad9Inspector14ServiceCheckInEPKc, symObjAddr: 0x1A6, symBinAddr: 0x100001920, symSize: 0x12 }
+  - { offset: 0x8939, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad11MachMessage7GetDataEv, symObjAddr: 0x796, symBinAddr: 0x100001F10, symSize: 0x2C }
+  - { offset: 0x897A, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16NonAllocatingMapILm256ELm256ELm64EE11SetKeyValueEPKcS3_, symObjAddr: 0x7C2, symBinAddr: 0x100001F3C, symSize: 0xF4 }
+  - { offset: 0x989B, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16MinidumpLocationC2EP8NSString, symObjAddr: 0x8B6, symBinAddr: 0x100002030, symSize: 0x108 }
+  - { offset: 0xA287, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad16NonAllocatingMapILm256ELm256ELm64EE9RemoveKeyEPKc, symObjAddr: 0xAD2, symBinAddr: 0x10000224C, symSize: 0x5F }
+  - { offset: 0xA56D, size: 0x8, addend: 0x0, symName: __ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC2B8ne180100ILi0EEEPKc, symObjAddr: 0x9BE, symBinAddr: 0x100002138, symSize: 0x94 }
+  - { offset: 0xABF9, size: 0x8, addend: 0x0, symName: __ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE20__throw_length_errorB8ne180100Ev, symObjAddr: 0xA52, symBinAddr: 0x1000021CC, symSize: 0x10 }
+  - { offset: 0xAC21, size: 0x8, addend: 0x0, symName: __ZNSt3__120__throw_length_errorB8ne180100EPKc, symObjAddr: 0xA62, symBinAddr: 0x1000021DC, symSize: 0x4C }
+  - { offset: 0xAC2C, size: 0x8, addend: 0x0, symName: __ZNSt12length_errorC1B8ne180100EPKc, symObjAddr: 0xAAE, symBinAddr: 0x100002228, symSize: 0x24 }
+  - { offset: 0xCFF0, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x1000022AB, symSize: 0xBD }
+  - { offset: 0xD9A4, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x1000022AB, symSize: 0xBD }
+  - { offset: 0x13AE9, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad25EnsureDirectoryPathExistsEP8NSString, symObjAddr: 0x0, symBinAddr: 0x100002368, symSize: 0x86 }
+  - { offset: 0x13D5A, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad25EnsureDirectoryPathExistsEP8NSString, symObjAddr: 0x0, symBinAddr: 0x100002368, symSize: 0x86 }
+  - { offset: 0x13E6F, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad10ConfigFile9WriteDataEPKvm, symObjAddr: 0x86, symBinAddr: 0x1000023EE, symSize: 0x22 }
+  - { offset: 0x13F2D, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad10ConfigFile16AppendConfigDataEPKcPKvm, symObjAddr: 0xA8, symBinAddr: 0x100002410, symSize: 0xFC }
+  - { offset: 0x14153, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad10ConfigFile18AppendConfigStringEPKcS2_, symObjAddr: 0x1A4, symBinAddr: 0x10000250C, symSize: 0x36 }
+  - { offset: 0x141D7, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad10ConfigFile25AppendCrashTimeParametersEPKc, symObjAddr: 0x1DA, symBinAddr: 0x100002542, symSize: 0xF6 }
+  - { offset: 0x14455, size: 0x8, addend: 0x0, symName: __ZN15google_breakpad10ConfigFile9WriteFileEPKcPKNS_16NonAllocatingMapILm256ELm256ELm64EEES2_S2_, symObjAddr: 0x2D0, symBinAddr: 0x100002638, symSize: 0x11E }
+  - { offset: 0x14A1B, size: 0x8, addend: 0x0, symName: __ZN8breakpad17BootstrapRegisterEjPcj, symObjAddr: 0x0, symBinAddr: 0x100002756, symSize: 0xA }
+  - { offset: 0x14A2E, size: 0x8, addend: 0x0, symName: __ZN8breakpad17BootstrapRegisterEjPcj, symObjAddr: 0x0, symBinAddr: 0x100002756, symSize: 0xA }
+...

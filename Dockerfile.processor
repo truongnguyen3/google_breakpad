@@ -1,0 +1,62 @@
+# Dockerfile for Breakpad crash processor service
+
+FROM ubuntu:22.04
+
+# Install dependencies
+RUN apt-get update && apt-get install -y \
+    build-essential \
+    autotools-dev \
+    automake \
+    libtool \
+    pkg-config \
+    python3 \
+    python3-pip \
+    python3-dev \
+    curl \
+    wget \
+    git \
+    postgresql-client \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Python dependencies
+RUN pip3 install \
+    psycopg2-binary \
+    redis \
+    requests \
+    flask \
+    gunicorn \
+    watchdog
+
+# Create app directory
+WORKDIR /app
+
+# Copy and build Breakpad processor tools
+COPY . /tmp/breakpad
+WORKDIR /tmp/breakpad
+
+# Configure and build Breakpad processor tools
+RUN ./configure --disable-client --enable-tools && \
+    make -j$(nproc) && \
+    make install
+
+# Copy processor tools to app directory
+RUN cp src/processor/minidump_stackwalk /usr/local/bin/ && \
+    cp src/tools/linux/dump_syms/dump_syms /usr/local/bin/ && \
+    cp src/tools/linux/symupload/symupload /usr/local/bin/
+
+# Create application structure
+WORKDIR /app
+RUN mkdir -p crashes symbols processed config scripts
+
+# Copy application scripts
+COPY server/scripts/ ./scripts/
+COPY server/config/ ./config/
+
+# Set permissions
+RUN chmod +x scripts/*.py scripts/*.sh
+
+# Expose port for web interface
+EXPOSE 8080
+
+# Default command
+CMD ["python3", "/app/scripts/crash_processor.py"]

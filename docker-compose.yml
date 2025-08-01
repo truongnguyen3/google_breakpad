@@ -1,0 +1,87 @@
+version: '3.8'
+
+services:
+  # Nginx reverse proxy and static file server
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+      - ./data/symbols:/var/www/symbols:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - crash-processor
+      - web-dashboard
+    restart: unless-stopped
+
+  # Crash report processor service
+  crash-processor:
+    build:
+      context: .
+      dockerfile: Dockerfile.processor
+    volumes:
+      - ./data/crashes:/app/crashes
+      - ./data/symbols:/app/symbols
+      - ./data/processed:/app/processed
+      - ./config:/app/config:ro
+    environment:
+      - DATABASE_URL=postgresql://breakpad:breakpad_pass@postgres:5432/breakpad_db
+      - REDIS_URL=redis://redis:6379/0
+    depends_on:
+      - postgres
+      - redis
+    restart: unless-stopped
+
+  # Web dashboard for viewing crash reports
+  web-dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    volumes:
+      - ./data/processed:/app/processed:ro
+      - ./config:/app/config:ro
+    environment:
+      - DATABASE_URL=postgresql://breakpad:breakpad_pass@postgres:5432/breakpad_db
+    depends_on:
+      - postgres
+    restart: unless-stopped
+
+  # PostgreSQL database
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_DB=breakpad_db
+      - POSTGRES_USER=breakpad
+      - POSTGRES_PASSWORD=breakpad_pass
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./sql/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    restart: unless-stopped
+
+  # Redis for job queuing
+  redis:
+    image: redis:7-alpine
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+
+  # Symbol uploader service
+  symbol-uploader:
+    build:
+      context: .
+      dockerfile: Dockerfile.processor
+    command: ["python", "/app/scripts/symbol_organizer.py"]
+    volumes:
+      - ./data/symbols:/app/symbols
+      - ./data/uploads:/app/uploads
+    environment:
+      - WATCH_DIRECTORY=/app/uploads
+      - SYMBOL_DIRECTORY=/app/symbols
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  redis_data:
